@@ -1,57 +1,52 @@
-# 📊 Báo cáo dòng tiền theo sector — 01/12/2026
+# 📊 Báo cáo dòng tiền theo sector — 03/12/2026
 
-_Cập nhật lúc 22:13 (GMT+7) · Nguồn: CoinGecko, DefiLlama_
+_Cập nhật lúc 03:55 (GMT+7) · Nguồn: CoinGecko, DefiLlama_
 
 ## ⚡ Tóm tắt nhanh
 
-- Sector tăng mạnh nhất: **Yield Farming** (+11.16%, +$901.58M)
-- Hút nhiều vốn hóa nhất (tính theo $): **Smart Contract Platform** (+$52.75B)
-- Volume đột biến nhất: **Yield-Bearing Tokens** (1.8x trung bình 7 ngày)
-- Stablecoin chảy vào nhiều nhất: **Tron** (+$24.19M / 24h)
-- Tổng cung stablecoin USD: $279.53B (−$893.28M 24h · −$2.66B 7 ngày)
+- Sector tăng mạnh nhất: **VPN** (+4.92%, +$24.33M)
+- Hút nhiều vốn hóa nhất (tính theo $): **Tokenized Assets** (+$439.37M)
+- Volume đột biến nhất: **Gaming Blockchains** (1.9x trung bình 7 ngày)
+- Stablecoin chảy vào nhiều nhất: **Ethereum** (+$369.67M / 24h)
+- Tổng cung stablecoin USD: $280.06B (+$300.55M 24h · −$1.36B 7 ngày)
 
 ## 🚀 Sector tăng vốn hóa mạnh nhất (24h)
 
 | # | Sector | MC 24h | Δ MC | Market cap | Volume 24h | Top coins |
 |---|---|---|---|---|---|---|
-| 1 | Yield Farming | +11.16% | +$901.58M | $8.98B | $737.81M | uniswap, bitway, aave |
-| 2 | Quantum-Resistant | +10.66% | +$1.59B | $16.47B | $1.13B | zcash, algorand, injective-protocol |
-| 3 | Zero Knowledge (ZK) | +9.60% | +$1.56B | $17.75B | $1.18B | zcash, midnight-3, polygon-ecosystem-token |
-| 4 | Stablecoin Issuer | +8.95% | +$434.72M | $5.29B | $720.45M | aave, ethena, sky |
-| 5 | Liquid Restaking Governance Tokens | +8.80% | +$56.68M | $700.68M | $86.17M | ether-fi, pendle, kernel-2 |
-| 6 | SocialFi | +8.57% | +$108.16M | $1.37B | $145.88M | pump-fun, swop-2, project-galaxy |
-| 7 | Data Availability | +8.43% | +$385.89M | $4.97B | $669.62M | near, celestia, unibase |
-| 8 | Privacy Coins | +8.27% | +$1.69B | $22.14B | $1.05B | zcash, monero, decred |
-| 9 | Governance | +8.21% | +$2.68B | $35.26B | $2.99B | hyperliquid, uniswap, bitway |
-| 10 | Restaking | +8.21% | +$70.32M | $926.63M | $139.59M | wrapped-eeth, kelp-dao-restaked-eth, ether-fi |
+| 1 | VPN | +4.92% | +$24.33M | $519.08M | $7.57M | beldex, nym, gamecow |
+| 2 | Name Service | +3.54% | +$22.51M | $659.00M | $13.87M | beldex, ethereum-name-service, bonfida |
+| 3 | Data Availability | +2.54% | +$127.94M | $5.17B | $633.94M | near, celestia, unibase |
+| 4 | Tokenized Exchange-Traded Funds (ETFs) | +1.80% | +$16.52M | $933.16M | $335.41M | semicon-bull-3x-etf-bstocks-tokenized-stock, nasdaq-xstock, sp500-xstock |
+| 5 | Tokenized Exchange-Traded Product (ETPs) | +1.80% | +$16.52M | $933.21M | $335.41M | semicon-bull-3x-etf-bstocks-tokenized-stock, nasdaq-xstock, sp500-xstock |
+| 6 | Ondo Tokenized Assets | +1.79% | +$17.87M | $1.01B | $130.87M | circle-internet-group-ondo-tokenized-stock, ishares-core-s-p-500-etf-ondo-tokenized-etf, spdr-s-p-500-etf-ondo-tokenized-etf |
+| 7 | Tokenized Gold | +1.42% | +$71.33M | $5.09B | $228.80M | tether-gold, pax-gold, kinesis-gold |
+| 8 | Tokenized Commodities | +1.35% | +$70.74M | $5.31B | $236.30M | tether-gold, pax-gold, kinesis-gold |
+| 9 | Tokenized Private Credit | +1.27% | +$363.50M | $29.09B | $28.63M | figure-heloc, pareto-aa-tranche-falconx-usdc |
+| 10 | Masternodes | +1.25% | +$13.05M | $1.06B | $40.65M | beldex, dash, ontology |
 
 ## 💰 Top sector hút vốn hóa nhiều nhất (tính theo $)
 
 | # | Sector | MC 24h | Δ MC | Market cap | Volume 24h | Top coins |
 |---|---|---|---|---|---|---|
-| 1 | Smart Contract Platform | +3.09% | +$52.75B | $1,758.27B | $61.52B | bitcoin, ethereum, binancecoin |
-| 2 | Layer 1 (L1) | +3.10% | +$52.10B | $1,733.56B | $59.99B | bitcoin, ethereum, binancecoin |
-| 3 | Proof of Work (PoW) | +3.13% | +$38.47B | $1,267.46B | $38.09B | bitcoin, zcash, dogecoin |
-| 4 | Proof of Stake (PoS) | +3.17% | +$12.15B | $395.82B | $20.44B | ethereum, binancecoin, solana |
-| 5 | Made in USA | +2.20% | +$5.93B | $275.07B | $23.44B | usd-coin, ripple, solana |
+| 1 | Tokenized Assets | +0.87% | +$439.37M | $51.02B | $1.55B | figure-heloc, tether-gold, ondo-us-dollar-yield |
+| 2 | Tokenized Private Credit | +1.27% | +$363.50M | $29.09B | $28.63M | figure-heloc, pareto-aa-tranche-falconx-usdc |
+| 3 | Real World Assets (RWA) | +0.27% | +$189.95M | $70.46B | $2.19B | figure-heloc, chainlink, stellar |
+| 4 | Data Availability | +2.54% | +$127.94M | $5.17B | $633.94M | near, celestia, unibase |
+| 5 | Tokenized Gold | +1.42% | +$71.33M | $5.09B | $228.80M | tether-gold, pax-gold, kinesis-gold |
 
 ## 🔥 Đột biến volume (so với trung bình 7 ngày)
 
 | # | Sector | Volume 24h | TB 7 ngày | Gấp | MC 24h |
 |---|---|---|---|---|---|
-| 1 | Yield-Bearing Tokens | $17.45M | $9.79M | 1.78x | +0.72% |
-| 2 | Liquid Staking Governance Tokens | $147.04M | $87.23M | 1.69x | +7.80% |
-| 3 | Solana Meme | $511.36M | $325.11M | 1.57x | +7.79% |
+| 1 | Gaming Blockchains | $112.63M | $58.21M | 1.93x | -2.80% |
+| 2 | Yield-Bearing Tokens | $18.95M | $10.10M | 1.88x | +0.37% |
 
 ## 🌐 Hệ sinh thái (ecosystem) tăng mạnh nhất
 
 | # | Sector | MC 24h | Δ MC | Market cap | Volume 24h | Top coins |
 |---|---|---|---|---|---|---|
-| 1 | Pump.fun Ecosystem | +4.76% | +$36.70M | $807.57M | $116.93M | fartcoin, comedian, jelly-my-jelly |
-| 2 | Morpho Ecosystem | +4.21% | +$46.26M | $1.15B | $10.95M | morpho, steakhouse-usdc, steakhouse-usdc-base-morpho-vault |
-| 3 | BackedFi xStocks Ecosystem | +3.41% | +$35.16M | $1.07B | $120.02M | nvidia-xstock, circle-xstock, strategy-pp-variable-xstock |
-| 4 | bStocks Ecosystem | +3.29% | +$40.93M | $1.28B | $614.54M | nvidia-bstocks, semicon-bull-3x-etf-bstocks-tokenized-stock, circle-internet-group-bstock |
-| 5 | Venice Ecosystem | +2.80% | +$36.98M | $1.36B | $56.92M | venice-token, diem, dolphin-2 |
+| 1 | Four.meme Ecosystem (BNB Memes) | +0.58% | +$3.37M | $587.42M | $17.87M | bianrensheng, siren-2, lobster-2 |
 
 ## 💵 Dòng stablecoin theo chain
 
@@ -59,44 +54,44 @@ _Cập nhật lúc 22:13 (GMT+7) · Nguồn: CoinGecko, DefiLlama_
 
 | # | Chain | Δ 24h | % 24h | Δ 7 ngày | Tổng stablecoin |
 |---|---|---|---|---|---|
-| 1 | Tron | +$24.19M | +0.03% | −$365.89M | $92.64B |
-| 2 | Stable | +$23.79M | +51.85% | +$22.96M | $69.68M |
-| 3 | Ink | +$22.54M | +4.44% | −$8.89M | $530.11M |
-| 4 | Tempo | +$14.22M | +1.75% | +$28.98M | $827.05M |
-| 5 | Provenance | +$13.11M | +4.33% | −$16.68M | $315.60M |
-| 6 | OP Mainnet | +$12.17M | +2.56% | +$57.31M | $487.35M |
-| 7 | Aptos | +$9.58M | +0.98% | +$32.52M | $989.79M |
+| 1 | Ethereum | +$369.67M | +0.29% | +$106.31M | $128.09B |
+| 2 | Tempo | +$235.88M | +28.95% | +$237.01M | $1.05B |
+| 3 | XRPL | +$146.46M | +20.93% | +$7.30M | $846.05M |
+| 4 | Stellar | +$52.81M | +13.10% | +$55.43M | $456.00M |
+| 5 | Aptos | +$35.60M | +3.60% | +$61.09M | $1.02B |
+| 6 | Monad | +$24.11M | +4.37% | −$32.51M | $575.43M |
+| 7 | Robinhood Chain | +$23.26M | +2.29% | +$23.39M | $1.04B |
 
 **Rút ra nhiều nhất 24h**
 
 | # | Chain | Δ 24h | % 24h | Δ 7 ngày | Tổng stablecoin |
 |---|---|---|---|---|---|
-| 1 | Ethereum | −$411.20M | -0.32% | −$635.32M | $127.74B |
-| 2 | Solana | −$200.06M | -1.56% | −$1.20B | $12.60B |
-| 3 | XRPL | −$119.59M | -14.79% | −$144.50M | $689.06M |
-| 4 | Avalanche | −$68.89M | -6.70% | +$97.48M | $959.82M |
-| 5 | Arc | −$43.61M | -2.52% | +$155.52M | $1.69B |
+| 1 | Solana | −$229.57M | -1.80% | −$910.59M | $12.68B |
+| 2 | Arbitrum | −$190.31M | -4.78% | −$509.49M | $3.79B |
+| 3 | Base | −$82.21M | -1.73% | −$75.62M | $4.67B |
+| 4 | Arc | −$44.04M | -2.51% | +$10.75M | $1.71B |
+| 5 | Ink | −$26.53M | -4.60% | +$111.25M | $550.72M |
 
 **Xu hướng 7 ngày — hút stablecoin mạnh nhất**
 
 | # | Chain | Δ 7 ngày | % 7 ngày | Tổng stablecoin |
 |---|---|---|---|---|
-| 1 | Arc | +$155.52M | +10.15% | $1.69B |
-| 2 | Avalanche | +$97.48M | +11.30% | $959.82M |
-| 3 | OP Mainnet | +$57.31M | +13.33% | $487.35M |
-| 4 | Sui | +$53.73M | +9.03% | $648.91M |
-| 5 | Aptos | +$32.52M | +3.40% | $989.79M |
+| 1 | Tempo | +$237.01M | +29.13% | $1.05B |
+| 2 | Ink | +$111.25M | +25.31% | $550.72M |
+| 3 | Ethereum | +$106.31M | +0.08% | $128.09B |
+| 4 | Avalanche | +$85.92M | +9.83% | $959.52M |
+| 5 | Aptos | +$61.09M | +6.34% | $1.02B |
 
 
 ## 📉 Sector giảm mạnh nhất (24h)
 
 | # | Sector | MC 24h | Δ MC | Market cap | Volume 24h | Top coins |
 |---|---|---|---|---|---|---|
-| 1 | Prediction Markets | -24.15% | −$530.75M | $1.67B | $15.64M | rain, overtime, dexsport |
-| 2 | Gambling (GambleFi) | -20.09% | −$527.21M | $2.10B | $19.98M | rain, shuffle-2, rollbit-coin |
-| 3 | Options | -19.54% | −$501.59M | $2.06B | $25.48M | rain, derive, hegic |
-| 4 | TimeFi | -13.81% | −$137.40M | $857.53M | $60.64M | pieverse |
-| 5 | AI Applications | -2.37% | −$70.13M | $2.89B | $218.40M | venice-token, pieverse, quack-ai |
+| 1 | Zero Knowledge (ZK) | -5.85% | −$1.04B | $16.81B | $810.49M | zcash, polygon-ecosystem-token, midnight-3 |
+| 2 | Quantum-Resistant | -5.63% | −$933.97M | $15.64B | $726.60M | zcash, algorand, injective-protocol |
+| 3 | Bitcoin Sidechains | -4.45% | −$37.74M | $810.91M | $47.12M | blockstack, starknet, merlin-chain |
+| 4 | Privacy Coins | -4.17% | −$933.23M | $21.42B | $656.14M | zcash, monero, decred |
+| 5 | Binance Wallet IDO | -3.94% | −$77.29M | $1.89B | $182.97M | midnight-3, sentient, zama |
 
 
 ---

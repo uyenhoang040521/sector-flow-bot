@@ -1,0 +1,771 @@
+{
+ "date": "2026-12-03",
+ "categories": {
+  "smart-contract-platform": {
+   "name": "Smart Contract Platform",
+   "mcap": 1728269675350.3691,
+   "volume_24h": 43418899118.85724,
+   "mcap_pct_24h": -1.2465897566239263
+  },
+  "layer-1": {
+   "name": "Layer 1 (L1)",
+   "mcap": 1703754744896.4866,
+   "volume_24h": 42215291842.58128,
+   "mcap_pct_24h": -1.2455081206338825
+  },
+  "proof-of-work-pow": {
+   "name": "Proof of Work (PoW)",
+   "mcap": 1242004828513.8599,
+   "volume_24h": 26016160940.371952,
+   "mcap_pct_24h": -1.3848999319007924
+  },
+  "proof-of-stake-pos": {
+   "name": "Proof of Stake (PoS)",
+   "mcap": 392174000136.2661,
+   "volume_24h": 14120149194.35553,
+   "mcap_pct_24h": -0.7483059074806347
+  },
+  "stablecoins": {
+   "name": "Stablecoins",
+   "mcap": 278378580352.2324,
+   "volume_24h": 50621264024.12144,
+   "mcap_pct_24h": -0.07484707936042952
+  },
+  "usd-stablecoin": {
+   "name": "USD Stablecoin",
+   "mcap": 275612598378.20703,
+   "volume_24h": 50526255461.079666,
+   "mcap_pct_24h": -0.09625234510679696
+  },
+  "made-in-usa": {
+   "name": "Made in USA",
+   "mcap": 272408326747.25302,
+   "volume_24h": 18803664857.63593,
+   "mcap_pct_24h": -1.2084291312420665
+  },
+  "fiat-backed-stablecoin": {
+   "name": "Fiat-backed Stablecoin",
+   "mcap": 266069737449.09192,
+   "volume_24h": 49716466761.87428,
+   "mcap_pct_24h": -0.06998567240285153
+  },
+  "exchange-based-tokens": {
+   "name": "Exchange-based Tokens",
+   "mcap": 124449008330.64899,
+   "volume_24h": 2525468250.1525373,
+   "mcap_pct_24h": -1.147339082683539
+  },
+  "made-in-china": {
+   "name": "Made in China",
+   "mcap": 111830796549.00172,
+   "volume_24h": 1202305715.8142877,
+   "mcap_pct_24h": -0.7048076103472742
+  },
+  "base-native": {
+   "name": "Base Native",
+   "mcap": 101515230210.13165,
+   "volume_24h": 13241950404.370657,
+   "mcap_pct_24h": -0.6006539714296264
+  },
+  "centralized-exchange-token-cex": {
+   "name": "Centralized Exchange (CEX) Token",
+   "mcap": 99134206077.21068,
+   "volume_24h": 919134555.2461177,
+   "mcap_pct_24h": -0.9993975602881533
+  },
+  "genius-act-compliant-stablecoin": {
+   "name": "GENIUS Act Compliant Stablecoin",
+   "mcap": 71160716636.72992,
+   "volume_24h": 11040988219.979097,
+   "mcap_pct_24h": -0.3693496180501431
+  },
+  "real-world-assets-rwa": {
+   "name": "Real World Assets (RWA)",
+   "mcap": 70464499590.90497,
+   "volume_24h": 2190933338.306122,
+   "mcap_pct_24h": 0.2702949897220302
+  },
+  "mica-compliant-stablecoin": {
+   "name": "MiCA-Compliant Stablecoin",
+   "mcap": 69389415366.39308,
+   "volume_24h": 11007794944.912838,
+   "mcap_pct_24h": -0.38262447343710776
+  },
+  "decentralized-finance-defi": {
+   "name": "Decentralized Finance (DeFi)",
+   "mcap": 56548514083.21624,
+   "volume_24h": 3196008905.392962,
+   "mcap_pct_24h": -1.1884834304367577
+  },
+  "tokenized-products": {
+   "name": "Tokenized Assets",
+   "mcap": 51015036036.521194,
+   "volume_24h": 1551573840.6324158,
+   "mcap_pct_24h": 0.8687337414209354
+  },
+  "privacy": {
+   "name": "Privacy",
+   "mcap": 38796188423.668495,
+   "volume_24h": 1849849871.94161,
+   "mcap_pct_24h": -2.756255529072911
+  },
+  "governance": {
+   "name": "Governance",
+   "mcap": 34648092405.63484,
+   "volume_24h": 2162866731.073466,
+   "mcap_pct_24h": -1.214838642340716
+  },
+  "tokenized-private-credit": {
+   "name": "Tokenized Private Credit",
+   "mcap": 29091099741.97864,
+   "volume_24h": 28631873.698328897,
+   "mcap_pct_24h": 1.2653191850905652
+  },
+  "decentralized-exchange": {
+   "name": "Decentralized Exchange (DEX)",
+   "mcap": 26554761344.535748,
+   "volume_24h": 1681312889.4702325,
+   "mcap_pct_24h": -1.808921245018808
+  },
+  "privacy-coins": {
+   "name": "Privacy Coins",
+   "mcap": 21423166048.212925,
+   "volume_24h": 656135205.2377752,
+   "mcap_pct_24h": -4.174319042539644
+  },
+  "decentralized-perpetuals": {
+   "name": "Perpetuals",
+   "mcap": 20608631609.431736,
+   "volume_24h": 1015885509.5436623,
+   "mcap_pct_24h": -1.9726366293101563
+  },
+  "meme-token": {
+   "name": "Meme",
+   "mcap": 20367327521.720974,
+   "volume_24h": 1458121513.3245444,
+   "mcap_pct_24h": -0.29261997973844595
+  },
+  "infrastructure": {
+   "name": "Infrastructure",
+   "mcap": 19614278329.941406,
+   "volume_24h": 1200563933.0393212,
+   "mcap_pct_24h": -1.4395699100126846
+  },
+  "decentralized-derivatives": {
+   "name": "Derivatives",
+   "mcap": 17965459323.378853,
+   "volume_24h": 866913213.9602026,
+   "mcap_pct_24h": -1.9018357519359808
+  },
+  "artificial-intelligence": {
+   "name": "Artificial Intelligence (AI)",
+   "mcap": 17404030233.789673,
+   "volume_24h": 1428535749.9932284,
+   "mcap_pct_24h": -0.15390138726604274
+  },
+  "binance-alpha-spotlight": {
+   "name": "Binance Alpha Spotlight",
+   "mcap": 17088717391.09948,
+   "volume_24h": 1185444300.6984677,
+   "mcap_pct_24h": -1.3220572011278626
+  },
+  "zero-knowledge-zk": {
+   "name": "Zero Knowledge (ZK)",
+   "mcap": 16814364286.888584,
+   "volume_24h": 810491052.0723937,
+   "mcap_pct_24h": -5.850114574039023
+  },
+  "quantum-resistant": {
+   "name": "Quantum-Resistant",
+   "mcap": 15644706493.958015,
+   "volume_24h": 726597332.9693633,
+   "mcap_pct_24h": -5.633563624100072
+  },
+  "privacy-infrastructure": {
+   "name": "Privacy Infrastructure",
+   "mcap": 13601827676.072826,
+   "volume_24h": 953029830.1541212,
+   "mcap_pct_24h": -0.40586912250748075
+  },
+  "dog-themed-coins": {
+   "name": "Dog-Themed",
+   "mcap": 12434572333.685415,
+   "volume_24h": 495665201.95084727,
+   "mcap_pct_24h": -0.5088833694247319
+  },
+  "chain-abstraction": {
+   "name": "Chain Abstraction",
+   "mcap": 11483998778.082827,
+   "volume_24h": 857320580.141892,
+   "mcap_pct_24h": 0.3056029481642649
+  },
+  "4chan-themed": {
+   "name": "4chan-Themed",
+   "mcap": 11427647171.682186,
+   "volume_24h": 655927204.1748018,
+   "mcap_pct_24h": -0.9461407555971166
+  },
+  "elon-musk-inspired-coins": {
+   "name": "Elon Musk-Inspired",
+   "mcap": 9272041695.126085,
+   "volume_24h": 340097056.1315314,
+   "mcap_pct_24h": -0.6787620226335404
+  },
+  "yield-farming": {
+   "name": "Yield Farming",
+   "mcap": 9103953901.945206,
+   "volume_24h": 537048817.1286101,
+   "mcap_pct_24h": -0.6381314564122773
+  },
+  "rwa-protocol": {
+   "name": "RWA Protocol",
+   "mcap": 9047220988.99216,
+   "volume_24h": 356711810.7746153,
+   "mcap_pct_24h": -1.297011506592931
+  },
+  "cross-chain-communication": {
+   "name": "Cross-chain Communication",
+   "mcap": 8295819854.146986,
+   "volume_24h": 360985621.72618324,
+   "mcap_pct_24h": -1.6483948528672434
+  },
+  "tokenized-treasuries": {
+   "name": "Tokenized Treasuries",
+   "mcap": 8026222531.348882,
+   "volume_24h": 5189708.280924898,
+   "mcap_pct_24h": 0.5447784316661135
+  },
+  "oracle": {
+   "name": "Oracle",
+   "mcap": 7674277298.066338,
+   "volume_24h": 324511662.5377895,
+   "mcap_pct_24h": -1.3464894546708126
+  },
+  "x402-ecosystem": {
+   "name": "x402 Ecosystem",
+   "mcap": 7560284992.980751,
+   "volume_24h": 314593722.02212006,
+   "mcap_pct_24h": -1.4469693027308999
+  },
+  "depin": {
+   "name": "DePIN",
+   "mcap": 7364415276.059216,
+   "volume_24h": 406020747.9499879,
+   "mcap_pct_24h": -0.534585058485178
+  },
+  "layer-2": {
+   "name": "Layer 2 (L2)",
+   "mcap": 7333428343.157951,
+   "volume_24h": 357233890.5735056,
+   "mcap_pct_24h": -1.3049143050059686
+  },
+  "synthetic-dollar": {
+   "name": "Synthetic Dollar",
+   "mcap": 6781813692.123512,
+   "volume_24h": 33233303.309078235,
+   "mcap_pct_24h": -0.5199488226347779
+  },
+  "privacy-blockchain": {
+   "name": "Privacy Blockchain",
+   "mcap": 5903213752.668537,
+   "volume_24h": 162870668.44496238,
+   "mcap_pct_24h": -1.7003648187653857
+  },
+  "automated-market-maker-amm": {
+   "name": "Automated Market Maker (AMM)",
+   "mcap": 5869451256.740342,
+   "volume_24h": 432992387.9900143,
+   "mcap_pct_24h": -1.1311170680742328
+  },
+  "tokenized-commodities": {
+   "name": "Tokenized Commodities",
+   "mcap": 5305017730.358145,
+   "volume_24h": 236298364.51951206,
+   "mcap_pct_24h": 1.351546373776803
+  },
+  "data-availability": {
+   "name": "Data Availability",
+   "mcap": 5171007143.557356,
+   "volume_24h": 633944003.051436,
+   "mcap_pct_24h": 2.536998775262016
+  },
+  "stablecoin-issuer": {
+   "name": "Stablecoin Issuer",
+   "mcap": 5097912182.968858,
+   "volume_24h": 492677758.3516305,
+   "mcap_pct_24h": -1.4351076031142926
+  },
+  "tokenized-gold": {
+   "name": "Tokenized Gold",
+   "mcap": 5087254782.451951,
+   "volume_24h": 228801985.2941423,
+   "mcap_pct_24h": 1.4221012638221975
+  },
+  "defi-pulse-index-dpi": {
+   "name": "Index Coop Defi Index",
+   "mcap": 5020642994.282385,
+   "volume_24h": 561587609.7572182,
+   "mcap_pct_24h": -1.2833214849578753
+  },
+  "bitcoin-fork": {
+   "name": "Bitcoin Fork",
+   "mcap": 4743263750.974932,
+   "volume_24h": 92429132.3495411,
+   "mcap_pct_24h": 0.761615094223348
+  },
+  "crypto-backed-stablecoin": {
+   "name": "Crypto-backed Stablecoin",
+   "mcap": 4478632392.867998,
+   "volume_24h": 54230736.23850058,
+   "mcap_pct_24h": -0.5161334246792588
+  },
+  "lending-borrowing": {
+   "name": "Lending/Borrowing Protocols",
+   "mcap": 3878706654.62973,
+   "volume_24h": 377096777.589599,
+   "mcap_pct_24h": -1.4791481033056937
+  },
+  "non-fungible-tokens-nft": {
+   "name": "NFT",
+   "mcap": 3572993860.8423862,
+   "volume_24h": 545081135.3996425,
+   "mcap_pct_24h": -0.5750940866749251
+  },
+  "yield-bearing-stablecoins": {
+   "name": "Yield-Bearing Stablecoin",
+   "mcap": 3200321065.213311,
+   "volume_24h": 23124032.208769366,
+   "mcap_pct_24h": 0.07606444281359706
+  },
+  "directed-acyclic-graph-dag": {
+   "name": "Directed Acyclic Graph (DAG)",
+   "mcap": 3177350615.6880417,
+   "volume_24h": 60569331.39896588,
+   "mcap_pct_24h": -1.6710711271116119
+  },
+  "trump-affiliated-tokens": {
+   "name": "Trump-Affiliated",
+   "mcap": 3040641696.10161,
+   "volume_24h": 703358440.1279875,
+   "mcap_pct_24h": -2.335928670857183
+  },
+  "layer-0-l0": {
+   "name": "Layer 0 (L0)",
+   "mcap": 3003187651.5302906,
+   "volume_24h": 117280899.83994626,
+   "mcap_pct_24h": -0.42440541069017673
+  },
+  "tokenized-stock": {
+   "name": "Tokenized Stocks",
+   "mcap": 2871170071.519637,
+   "volume_24h": 914066894.0592505,
+   "mcap_pct_24h": -1.4957044309231875
+  },
+  "yield-bearing-tokens": {
+   "name": "Yield-Bearing Tokens",
+   "mcap": 2808788320.845001,
+   "volume_24h": 18950175.68725543,
+   "mcap_pct_24h": 0.3724038404744573
+  },
+  "gaming": {
+   "name": "Gaming (GameFi)",
+   "mcap": 2790497477.56316,
+   "volume_24h": 335325299.0183422,
+   "mcap_pct_24h": -1.4161997862813778
+  },
+  "ai-applications": {
+   "name": "AI Applications",
+   "mcap": 2739745021.6164074,
+   "volume_24h": 189788950.48341915,
+   "mcap_pct_24h": -2.367252848771733
+  },
+  "ai-agents": {
+   "name": "AI Agents",
+   "mcap": 2727554298.2124248,
+   "volume_24h": 197548305.21337134,
+   "mcap_pct_24h": -2.8612069156460715
+  },
+  "crypto-card-issuer": {
+   "name": "Crypto Card Issuer",
+   "mcap": 2576963702.5295415,
+   "volume_24h": 7800864.960270027,
+   "mcap_pct_24h": -1.0484489148926464
+  },
+  "us-treasury-backed-stablecoin": {
+   "name": "US Treasury-backed Stablecoin",
+   "mcap": 2385417941.2687593,
+   "volume_24h": 5448695.158406133,
+   "mcap_pct_24h": 0.09323699678917477
+  },
+  "wallets": {
+   "name": "Wallets",
+   "mcap": 2106372259.0524516,
+   "volume_24h": 44301541.35531057,
+   "mcap_pct_24h": -0.31478640049388934
+  },
+  "gambling": {
+   "name": "Gambling (GambleFi)",
+   "mcap": 2050800185.2373307,
+   "volume_24h": 13571852.005211107,
+   "mcap_pct_24h": 0.5555613024063905
+  },
+  "neobank": {
+   "name": "Neobank",
+   "mcap": 1988182190.6211407,
+   "volume_24h": 56873919.735474214,
+   "mcap_pct_24h": -0.871001908272966
+  },
+  "decentralized-options": {
+   "name": "Options",
+   "mcap": 1987331708.4804623,
+   "volume_24h": 16841554.616674427,
+   "mcap_pct_24h": -1.1089052603197738
+  },
+  "solana-meme-coins": {
+   "name": "Solana Meme",
+   "mcap": 1946172582.1223943,
+   "volume_24h": 400512825.67515665,
+   "mcap_pct_24h": -0.3546326204613333
+  },
+  "frog-themed-coins": {
+   "name": "Frog-Themed",
+   "mcap": 1927756808.1502395,
+   "volume_24h": 293301470.5339202,
+   "mcap_pct_24h": -1.3050202824083925
+  },
+  "binance-wallet-ido": {
+   "name": "Binance Wallet IDO",
+   "mcap": 1885132160.0249124,
+   "volume_24h": 182971584.24348313,
+   "mcap_pct_24h": -3.93864646208666
+  },
+  "the-boy-s-club": {
+   "name": "The Boy’s Club",
+   "mcap": 1860758138.7812116,
+   "volume_24h": 271552830.07917064,
+   "mcap_pct_24h": -1.331755593763884
+  },
+  "binance-hodler-airdrops": {
+   "name": "Binance HODLer Airdrops",
+   "mcap": 1796224189.1135895,
+   "volume_24h": 317791439.0128996,
+   "mcap_pct_24h": -2.7350992622215298
+  },
+  "metaverse": {
+   "name": "Metaverse",
+   "mcap": 1640873687.5631235,
+   "volume_24h": 108684255.59828505,
+   "mcap_pct_24h": -1.544901406406163
+  },
+  "payment-solutions": {
+   "name": "Payment Solutions",
+   "mcap": 1636126643.8842063,
+   "volume_24h": 73225699.6544531,
+   "mcap_pct_24h": -1.6865709815892909
+  },
+  "prediction-markets": {
+   "name": "Prediction Markets",
+   "mcap": 1597971647.647893,
+   "volume_24h": 11634489.49414135,
+   "mcap_pct_24h": -0.48127094740220805
+  },
+  "rollup": {
+   "name": "Rollup",
+   "mcap": 1544662422.5284023,
+   "volume_24h": 160978875.16062012,
+   "mcap_pct_24h": -1.395883646795356
+  },
+  "socialfi": {
+   "name": "SocialFi",
+   "mcap": 1368281929.516786,
+   "volume_24h": 91619928.310233,
+   "mcap_pct_24h": -1.0013931554233644
+  },
+  "identity": {
+   "name": "Decentralized Identifier (DID)",
+   "mcap": 1357838275.2486691,
+   "volume_24h": 116783495.3817975,
+   "mcap_pct_24h": -1.198006041378408
+  },
+  "storage": {
+   "name": "Storage",
+   "mcap": 1300872462.6811535,
+   "volume_24h": 93654394.40374061,
+   "mcap_pct_24h": -0.6293681257641355
+  },
+  "venice-ecosystem": {
+   "name": "Venice Ecosystem",
+   "mcap": 1292719806.000984,
+   "volume_24h": 77982211.2430068,
+   "mcap_pct_24h": -2.781598875759721
+  },
+  "bstocks-ecosystem": {
+   "name": "bStocks Ecosystem",
+   "mcap": 1263544736.1159246,
+   "volume_24h": 530199099.7675403,
+   "mcap_pct_24h": -3.677707221452014
+  },
+  "ai-framework": {
+   "name": "AI Framework",
+   "mcap": 1209059608.5668728,
+   "volume_24h": 108941511.29863547,
+   "mcap_pct_24h": -0.8402846131744027
+  },
+  "play-to-earn": {
+   "name": "Play To Earn",
+   "mcap": 1207463848.2544746,
+   "volume_24h": 107280310.82864408,
+   "mcap_pct_24h": -2.0644225306856456
+  },
+  "analytics": {
+   "name": "Analytics",
+   "mcap": 1179754393.3287036,
+   "volume_24h": 90459036.93824439,
+   "mcap_pct_24h": -1.2950893608481304
+  },
+  "superchain-ecosystem": {
+   "name": "Optimism Superchain Ecosystem",
+   "mcap": 1164655587.9146378,
+   "volume_24h": 119368706.63685974,
+   "mcap_pct_24h": -0.9813106181658164
+  },
+  "morpho-ecosystem": {
+   "name": "Morpho Ecosystem",
+   "mcap": 1124760924.0616698,
+   "volume_24h": 8841978.07596092,
+   "mcap_pct_24h": -1.9990171959709313
+  },
+  "liquid-staking": {
+   "name": "Liquid Staking",
+   "mcap": 1107670131.4765992,
+   "volume_24h": 213139324.89807606,
+   "mcap_pct_24h": -1.6083560664034897
+  },
+  "sidechain": {
+   "name": "SideChain",
+   "mcap": 1074497903.8749127,
+   "volume_24h": 48576538.251147464,
+   "mcap_pct_24h": -3.1951075118446726
+  },
+  "xstocks-ecosystem": {
+   "name": "BackedFi xStocks Ecosystem",
+   "mcap": 1065910184.9205494,
+   "volume_24h": 124773630.19907208,
+   "mcap_pct_24h": -0.18098996350614238
+  },
+  "masternodes": {
+   "name": "Masternodes",
+   "mcap": 1055997531.7088226,
+   "volume_24h": 40650213.187072426,
+   "mcap_pct_24h": 1.2514521123627806
+  },
+  "ondo-tokenized-assets": {
+   "name": "Ondo Tokenized Assets",
+   "mcap": 1013409599.668384,
+   "volume_24h": 130869414.21242775,
+   "mcap_pct_24h": 1.7945865046615388
+  },
+  "dex-aggregator": {
+   "name": "Dex Aggregator",
+   "mcap": 1003695595.0807053,
+   "volume_24h": 65136943.20050983,
+   "mcap_pct_24h": -2.8167771513223814
+  },
+  "restaking": {
+   "name": "Restaking",
+   "mcap": 937037465.311985,
+   "volume_24h": 102982355.81418788,
+   "mcap_pct_24h": 0.5003897738667704
+  },
+  "tokenized-exchange-traded-product-etps": {
+   "name": "Tokenized Exchange-Traded Product (ETPs)",
+   "mcap": 933213074.1392157,
+   "volume_24h": 335413850.4620933,
+   "mcap_pct_24h": 1.8026482329871907
+  },
+  "tokenized-exchange-traded-funds-etfs": {
+   "name": "Tokenized Exchange-Traded Funds (ETFs)",
+   "mcap": 933159430.0081706,
+   "volume_24h": 335413427.9253713,
+   "mcap_pct_24h": 1.8027234616479677
+  },
+  "bitcoin-layer-2": {
+   "name": "Bitcoin Sidechains",
+   "mcap": 810913744.6734724,
+   "volume_24h": 47117399.10753469,
+   "mcap_pct_24h": -4.44725652209314
+  },
+  "pump-fun": {
+   "name": "Pump.fun Ecosystem",
+   "mcap": 802533509.1966681,
+   "volume_24h": 111721420.84523863,
+   "mcap_pct_24h": -0.3045136166693993
+  },
+  "timefi": {
+   "name": "TimeFi",
+   "mcap": 799459533.0546892,
+   "volume_24h": 52321344.29077152,
+   "mcap_pct_24h": -1.411743273526214
+  },
+  "eur-stablecoin": {
+   "name": "EUR Stablecoin",
+   "mcap": 789049338.6973177,
+   "volume_24h": 54133462.3635893,
+   "mcap_pct_24h": -0.4806816821600415
+  },
+  "internet-of-things-iot": {
+   "name": "Internet of Things (IOT)",
+   "mcap": 787273390.2161231,
+   "volume_24h": 20618158.028309293,
+   "mcap_pct_24h": -0.34838336476430315
+  },
+  "bittensor-subnets": {
+   "name": "Bittensor Subnets",
+   "mcap": 784451958.3643283,
+   "volume_24h": 14243263.805831868,
+   "mcap_pct_24h": -1.3868945032770696
+  },
+  "gaming-blockchains": {
+   "name": "Gaming Blockchains",
+   "mcap": 724136606.1762695,
+   "volume_24h": 112634180.09091839,
+   "mcap_pct_24h": -2.8009456240747204
+  },
+  "liquid-staking-governance-tokens": {
+   "name": "Liquid Staking Governance Tokens",
+   "mcap": 712461649.6750487,
+   "volume_24h": 81048854.96825755,
+   "mcap_pct_24h": -1.8761085106450488
+  },
+  "liquid-restaking-governance-token": {
+   "name": "Liquid Restaking Governance Tokens",
+   "mcap": 711738973.9030541,
+   "volume_24h": 61124716.649978444,
+   "mcap_pct_24h": 0.8583482967668661
+  },
+  "defai": {
+   "name": "DeFAI",
+   "mcap": 678464650.2338904,
+   "volume_24h": 61945133.329682216,
+   "mcap_pct_24h": -3.238101168906794
+  },
+  "name-service": {
+   "name": "Name Service",
+   "mcap": 659003513.5870972,
+   "volume_24h": 13871143.174024738,
+   "mcap_pct_24h": 3.5367400716916193
+  },
+  "mobile-mining": {
+   "name": "Mobile Mining",
+   "mcap": 616582322.0800723,
+   "volume_24h": 7054781.757744101,
+   "mcap_pct_24h": -0.05504353714912101
+  },
+  "chinese-meme": {
+   "name": "Chinese Meme",
+   "mcap": 606120687.7872156,
+   "volume_24h": 15936682.685039513,
+   "mcap_pct_24h": 0.8176170687683526
+  },
+  "four-meme-ecosystem": {
+   "name": "Four.meme Ecosystem (BNB Memes)",
+   "mcap": 587420876.8081403,
+   "volume_24h": 17866769.800153658,
+   "mcap_pct_24h": 0.5773631202455964
+  },
+  "parallel-evm": {
+   "name": "Parallelized EVM",
+   "mcap": 573948095.8925254,
+   "volume_24h": 97102428.67192917,
+   "mcap_pct_24h": -0.00399320004791816
+  },
+  "robotics": {
+   "name": "Robotics",
+   "mcap": 558510281.3832536,
+   "volume_24h": 32782208.036418825,
+   "mcap_pct_24h": -1.9393538978179168
+  },
+  "btcfi": {
+   "name": "BTCfi Protocol",
+   "mcap": 529635412.18667865,
+   "volume_24h": 76140873.1883093,
+   "mcap_pct_24h": -0.7665458294115144
+  },
+  "vpn": {
+   "name": "VPN",
+   "mcap": 519084646.750813,
+   "volume_24h": 7574541.182689905,
+   "mcap_pct_24h": 4.917316543577971
+  }
+ },
+ "stablecoin_chains": {
+  "Movement": 37500781.766314656,
+  "Starknet": 36234303.08562261,
+  "Tron": 92663550423.4511,
+  "Monad": 575425301.6453212,
+  "Aptos": 1024248654.261348,
+  "Tezos": 29033676.112685192,
+  "PulseChain": 26277605.49196744,
+  "Immutable zkEVM": 11249363.697646506,
+  "Hedera": 26208993.78599406,
+  "Algorand": 142760727.38954598,
+  "Polygon": 3320163485.0946555,
+  "Unichain": 54774237.88011699,
+  "Kava": 36660655.070343375,
+  "Ink": 550720161.1017551,
+  "Kaia": 195956892.94427574,
+  "Morph": 53373756.79752742,
+  "Osmosis": 13765988.046241745,
+  "Ethereum": 128094503725.43016,
+  "XDC": 107309354.97695364,
+  "Linea": 36537583.95720046,
+  "Cardano": 57412151.9521511,
+  "KCC": 10193532.20028736,
+  "Berachain": 29210191.494494516,
+  "Base": 4669853589.568445,
+  "Katana": 11311734.727246307,
+  "OP Mainnet": 494439301.93287575,
+  "BSC": 13740077437.021345,
+  "Flow": 36975278.23460743,
+  "Avalanche": 959519343.3146784,
+  "Arbitrum": 3790523920.4309106,
+  "Stacks": 11298103.092199484,
+  "Sui": 651054639.8512752,
+  "Plasma": 1044235224.3126664,
+  "TON": 555199463.4666022,
+  "ZKsync Era": 34151312.516804434,
+  "Sei": 37210512.26153224,
+  "Injective": 79933200.10078089,
+  "Stable": 70785148.6768398,
+  "X Layer": 1408971419.1539748,
+  "Etherlink": 22044697.61406377,
+  "Gnosis": 53147450.73595701,
+  "Omni": 79949986.65975,
+  "Conflux": 20056050.31443777,
+  "Celo": 113509459.88436978,
+  "MegaETH": 22442309.792571347,
+  "Hyperliquid L1": 5885711855.180212,
+  "Mantle": 501284082.1455062,
+  "Near": 132499525.51295601,
+  "Flare": 35724012.26455681,
+  "Plume Mainnet": 13891107.303126914,
+  "Solana": 12678201850.014841,
+  "Tempo": 1050760781.5459858,
+  "Polkadot": 68004543.548465,
+  "RISE": 30099456.663775396,
+  "XRPL": 846049993.689973,
+  "Cronos": 58889415.493363105,
+  "Ronin": 11276080.08760965,
+  "World Chain": 16005742.44538529,
+  "Arc": 1710749082.6051333,
+  "Stellar": 455999836.4930136,
+  "Pharos": 14574032.592807323,
+  "Sonic": 95600427.2906524,
+  "Robinhood Chain": 1039625859.1080474,
+  "Abcore": 18552297.28564489,
+  "XRPL EVM": 52672008.8285776,
+  "Provenance": 318075856.6910252,
+  "Mezo": 16466573.897841293,
+  "Hydration": 11595094.18652926
+ }
+}
